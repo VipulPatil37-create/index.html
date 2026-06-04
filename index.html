@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Hey Gayatri 💕</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600;700&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Quicksand',sans-serif;min-height:100vh;overflow:hidden;background:#fff0f5;}
+.page{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;transition:opacity 0.6s ease,transform 0.6s ease;}
+.page.hidden{opacity:0;pointer-events:none;transform:scale(0.96);}
+.hearts-bg{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden;}
+.hb{position:absolute;font-size:1.4rem;animation:floatHeart linear infinite;opacity:0.18;}
+@keyframes floatHeart{0%{transform:translateY(100vh) scale(0.8);}100%{transform:translateY(-10vh) scale(1.1);}}
+
+/* PAGE 1 */
+#page1{background:linear-gradient(135deg,#ffe4f0 0%,#ffd6f0 50%,#f0e6ff 100%);}
+.labubu{font-size:5rem;margin-bottom:8px;animation:bounce 2s ease-in-out infinite;}
+@keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(-12px);}}
+.q-text{font-size:1.2rem;color:#6b3a5a;font-weight:700;text-align:center;margin:12px 0 6px;line-height:1.5;}
+.name-highlight{color:#d63384;font-size:1.4rem;font-family:'Dancing Script',cursive;}
+.sub-text{font-size:0.95rem;color:#9b6484;margin-bottom:24px;font-style:italic;}
+.btn-row{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;}
+.btn{padding:14px 32px;border:none;border-radius:50px;font-family:'Quicksand',sans-serif;font-size:1.05rem;font-weight:700;cursor:pointer;transition:all 0.25s ease;box-shadow:0 4px 18px rgba(214,51,132,0.25);}
+.btn-yes{background:linear-gradient(135deg,#ff6fab,#d63384);color:#fff;}
+.btn-yes:hover{transform:translateY(-3px) scale(1.05);box-shadow:0 8px 24px rgba(214,51,132,0.4);}
+.btn-yes2{background:linear-gradient(135deg,#c084fc,#7c3aed);color:#fff;}
+.btn-yes2:hover{transform:translateY(-3px) scale(1.05);}
+
+/* PAGE 2 */
+#page2{background:linear-gradient(135deg,#fff0fa 0%,#f0f4ff 100%);}
+.bunny-container{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-bottom:16px;}
+.bunny{font-size:2.2rem;animation:bunnyBob 1.8s ease-in-out infinite;}
+.bunny:nth-child(2){animation-delay:0.3s;}
+.bunny:nth-child(3){animation-delay:0.6s;}
+@keyframes bunnyBob{0%,100%{transform:translateY(0) rotate(-3deg);}50%{transform:translateY(-8px) rotate(3deg);}}
+.q2-text{font-size:1.15rem;color:#5b3b7a;font-weight:700;text-align:center;margin:10px 0 6px;}
+.dotted{color:#d63384;font-size:1.3rem;}
+.hint-text{font-size:0.85rem;color:#a07ab0;margin-bottom:20px;font-style:italic;}
+.answer-row{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;}
+.btn-no{background:#fff;color:#a07ab0;border:2px solid #d4c0e8;padding:12px 28px;border-radius:50px;font-family:'Quicksand',sans-serif;font-size:1rem;font-weight:700;cursor:pointer;transition:all 0.3s;}
+.btn-no:hover{background:#f5f0ff;}
+#yesBtn2{background:linear-gradient(135deg,#ff6fab,#d63384);color:#fff;border:none;padding:12px 28px;border-radius:50px;font-family:'Quicksand',sans-serif;font-size:1rem;font-weight:700;cursor:pointer;transition:all 0.3s ease;box-shadow:0 4px 16px rgba(214,51,132,0.3);}
+#yesBtn2:hover{transform:scale(1.05);}
+.bunny-corner{position:absolute;font-size:1.8rem;opacity:0.5;animation:bunnyBob 2.2s ease-in-out infinite;}
+.bc-tl{top:20px;left:20px;}
+.bc-tr{top:20px;right:20px;animation-delay:0.5s;}
+.bc-bl{bottom:20px;left:20px;animation-delay:1s;}
+.bc-br{bottom:20px;right:20px;animation-delay:1.5s;}
+
+/* PAGE 3 */
+#page3{background:linear-gradient(135deg,#fff7e0 0%,#ffe8f0 100%);}
+.gift-icon{font-size:4.5rem;margin-bottom:10px;animation:giftPulse 2s ease-in-out infinite;}
+@keyframes giftPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.06) rotate(2deg);}}
+.q3-text{font-size:1.15rem;color:#6b3a5a;font-weight:700;text-align:center;margin-bottom:6px;}
+.sub3{font-size:0.9rem;color:#a07070;margin-bottom:22px;text-align:center;}
+.btn-yes3{background:linear-gradient(135deg,#fbbf24,#f59e0b);color:#fff;border:none;padding:14px 36px;border-radius:50px;font-family:'Quicksand',sans-serif;font-size:1.05rem;font-weight:700;cursor:pointer;box-shadow:0 4px 18px rgba(245,158,11,0.35);transition:all 0.25s;}
+.btn-yes3:hover{transform:translateY(-3px) scale(1.05);}
+.btn-no3{background:#fff;color:#a07ab0;border:2px solid #e0c0d0;padding:14px 36px;border-radius:50px;font-family:'Quicksand',sans-serif;font-size:1.05rem;font-weight:700;cursor:pointer;transition:all 0.25s;}
+.btn-no3:hover{background:#fff0f5;}
+
+/* CAT POPUP */
+.cat-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999;opacity:0;pointer-events:none;transition:opacity 0.3s;}
+.cat-overlay.show{opacity:1;pointer-events:all;}
+.cat-card{background:#fff;border-radius:24px;padding:32px 40px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.2);animation:popIn 0.4s ease;}
+@keyframes popIn{from{transform:scale(0.7);}to{transform:scale(1);}}
+.cat-emoji{font-size:5rem;display:block;margin-bottom:12px;}
+.cat-msg{font-size:1.2rem;font-weight:700;color:#d63384;margin-bottom:20px;}
+.btn-ok{background:linear-gradient(135deg,#ff6fab,#d63384);color:#fff;border:none;padding:12px 32px;border-radius:50px;font-family:'Quicksand',sans-serif;font-size:1rem;font-weight:700;cursor:pointer;}
+
+/* PAGE 4 */
+#page4{background:linear-gradient(135deg,#f0e6ff 0%,#ffd6f0 100%);}
+.gift-open{font-size:6rem;animation:giftOpen 0.6s ease forwards;}
+@keyframes giftOpen{0%{transform:scale(1);}50%{transform:scale(1.3) rotate(10deg);}100%{transform:scale(1) rotate(0deg);}}
+.cat-doll{font-size:5rem;margin-top:8px;animation:dollAppear 1s ease 0.5s both;}
+@keyframes dollAppear{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
+.ready-text{font-size:1.1rem;color:#6b3a5a;font-weight:700;margin:16px 0 6px;text-align:center;}
+.ready-sub{font-size:0.9rem;color:#9b6484;margin-bottom:20px;text-align:center;}
+.btn-ready{background:linear-gradient(135deg,#a855f7,#7c3aed);color:#fff;border:none;padding:14px 40px;border-radius:50px;font-family:'Quicksand',sans-serif;font-size:1.05rem;font-weight:700;cursor:pointer;box-shadow:0 4px 18px rgba(124,58,237,0.35);transition:all 0.25s;}
+.btn-ready:hover{transform:translateY(-3px) scale(1.05);}
+
+/* PAGE 5 */
+#page5{background:linear-gradient(135deg,#1a0a2e 0%,#2d1048 50%,#1a0a2e 100%);overflow-y:auto;justify-content:flex-start;padding-top:20px;}
+.watermark{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Dancing Script',cursive;font-size:6rem;color:rgba(255,255,255,0.045);pointer-events:none;z-index:0;white-space:nowrap;}
+.msg-container{position:relative;z-index:1;max-width:620px;width:100%;padding:40px 24px;text-align:center;}
+.floating-hearts-msg{font-size:1.6rem;margin-bottom:20px;animation:pulse 2s ease-in-out infinite;}
+@keyframes pulse{0%,100%{transform:scale(1);}50%{transform:scale(1.08);}}
+.msg-body{font-family:'Quicksand',sans-serif;font-size:1.05rem;line-height:1.85;color:#f0e6ff;text-align:left;}
+.msg-para{margin-bottom:20px;opacity:0;transform:translateY(20px);transition:opacity 0.8s ease,transform 0.8s ease;}
+.msg-para.visible{opacity:1;transform:translateY(0);}
+.heart-scatter{display:inline-block;margin:0 2px;font-size:1.1rem;}
+.msg-name{font-family:'Dancing Script',cursive;font-size:1.5rem;color:#ffb3d9;display:block;text-align:center;margin-top:28px;opacity:0;transition:opacity 1s ease 0.5s;}
+.msg-name.visible{opacity:1;}
+</style>
+</head>
+<body>
+
+<div class="hearts-bg" id="heartsBg"></div>
+
+<!-- PAGE 1 -->
+<div class="page" id="page1">
+  <div style="position:relative;z-index:1;text-align:center;">
+    <div class="labubu">🪆</div>
+    <div style="font-size:2rem;margin-bottom:4px;">🎀</div>
+    <div class="q-text">
+      Are you the best friend of<br>
+      <span class="name-highlight">Vipul Patil</span> —
+      <span class="name-highlight">Gayatri</span>, right? 🌸
+    </div>
+    <div class="sub-text">Only she can open this 💕</div>
+    <div class="btn-row">
+      <button class="btn btn-yes" onclick="goTo('page2')">Yes 🌸</button>
+      <button class="btn btn-yes2" onclick="goTo('page2')">Yes, of course! 💜</button>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page hidden" id="page2">
+  <span class="bunny-corner bc-tl">🐰</span>
+  <span class="bunny-corner bc-tr">🐰</span>
+  <span class="bunny-corner bc-bl">🐰</span>
+  <span class="bunny-corner bc-br">🐰</span>
+  <div style="position:relative;z-index:1;text-align:center;width:100%;">
+    <div class="bunny-container">
+      <span class="bunny">🐰</span>
+      <span class="bunny">🥹</span>
+      <span class="bunny">🐰</span>
+    </div>
+    <div class="q2-text">Did you really like<br><span class="dotted">Vipul......? 💕</span></div>
+    <div class="hint-text">(be honest, the bunnies are watching 🐰)</div>
+    <div class="answer-row">
+      <button class="btn-no" onclick="onNoClick()">Nooo 😤</button>
+      <button id="yesBtn2" onclick="goTo('page3')">Yes! 💖</button>
+    </div>
+    <div id="noHint" style="margin-top:12px;font-size:0.8rem;color:#c084fc;display:none;font-style:italic;">The yes button is getting bigger... maybe reconsider? 🐰</div>
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page hidden" id="page3">
+  <div style="position:relative;z-index:1;text-align:center;">
+    <div class="gift-icon">🎁</div>
+    <div class="q3-text">Do you want a gift? 🎁</div>
+    <div class="sub3">Vipul made something just for you ✨</div>
+    <div class="btn-row" style="gap:14px;justify-content:center;">
+      <button class="btn-no3" onclick="showCat()">No thanks 😶</button>
+      <button class="btn-yes3" onclick="goTo('page4')">Yes please! 🌟</button>
+    </div>
+  </div>
+</div>
+
+<!-- CAT POPUP -->
+<div class="cat-overlay" id="catOverlay">
+  <div class="cat-card">
+    <span class="cat-emoji">😾</span>
+    <div class="cat-msg">HOW DARE YOU?! 😤<br>The cat is offended.</div>
+    <button class="btn-ok" onclick="hideCat()">Okay okay, YES! 😂</button>
+  </div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page hidden" id="page4">
+  <div style="position:relative;z-index:1;text-align:center;">
+    <div class="gift-open" id="giftEmoji">🎁</div>
+    <div class="cat-doll" id="catDoll" style="display:none;">🐱🎀</div>
+    <div class="ready-text">A special message is waiting for you 💌</div>
+    <div class="ready-sub">Are you ready to read it?</div>
+    <button class="btn-ready" onclick="goTo('page5')">I'm ready 💜</button>
+  </div>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page hidden" id="page5">
+  <div class="watermark">from Vipul</div>
+  <div class="msg-container" id="msgContainer">
+    <div class="floating-hearts-msg">💜 🌸 💜 🌸 💜</div>
+    <div class="msg-body" id="msgBody">
+      <div class="msg-para" id="p0">
+        <span class="heart-scatter">💕</span> Hey <strong style="color:#ffb3d9;">Gayatri</strong>, <span class="heart-scatter">💕</span><br><br>
+        We just became friends, but even in this short time, I've noticed something different about you. You act strong, calm, and normal around people, but sometimes I feel like you've been carrying a lot inside for a very long time. And honestly, I just want you to know that you don't always have to pretend that everything is okay. <span class="heart-scatter">🤍</span>
+      </div>
+      <div class="msg-para" id="p1">
+        <span class="heart-scatter">💜</span> I may not fully understand everything you went through, but I know your past was harsh enough to leave scars that people can't see. Still, the fact that you're here, still trying, still caring about others, still smiling sometimes — that takes <em>real</em> strength. Most people would have given up emotionally long ago. <span class="heart-scatter">🌸</span>
+      </div>
+      <div class="msg-para" id="p2">
+        <span class="heart-scatter">💕</span> You deserve people who bring <strong style="color:#c084fc;">peace</strong> into your life, not more pain. I don't want to force happiness on you or act like healing happens overnight. I just want to remind you that your past does not decide your worth. <span class="heart-scatter">🤍</span>
+      </div>
+      <div class="msg-para" id="p3">
+        <span class="heart-scatter">🌸</span> Slowly, with time, I hope you start seeing yourself the way good people see you — <strong style="color:#ffb3d9;">kind, strong, valuable, and worthy of genuine care.</strong> <span class="heart-scatter">💜</span> <span class="heart-scatter">💕</span> <span class="heart-scatter">🌸</span>
+      </div>
+      <div class="msg-name" id="msgName">— with care, <span style="font-size:1.8rem;">Vipul 🌸</span></div>
+    </div>
+  </div>
+</div>
+
+<script>
+var yesBtnScale = 1;
+var noCount = 0;
+
+function generateHearts(){
+  var bg = document.getElementById('heartsBg');
+  for(var i=0;i<18;i++){
+    var h = document.createElement('span');
+    h.className='hb';
+    h.textContent=['💕','🌸','💜','🤍','✨'][Math.floor(Math.random()*5)];
+    h.style.left=Math.random()*100+'%';
+    h.style.animationDuration=(8+Math.random()*12)+'s';
+    h.style.animationDelay=(Math.random()*10)+'s';
+    h.style.fontSize=(0.9+Math.random()*1.2)+'rem';
+    bg.appendChild(h);
+  }
+}
+generateHearts();
+
+function goTo(id){
+  document.querySelectorAll('.page').forEach(function(p){p.classList.add('hidden');});
+  var target = document.getElementById(id);
+  target.classList.remove('hidden');
+  if(id==='page4'){
+    setTimeout(function(){
+      document.getElementById('giftEmoji').textContent='🎊';
+      setTimeout(function(){document.getElementById('catDoll').style.display='block';},600);
+    },400);
+  }
+  if(id==='page5'){
+    setTimeout(revealMessage,400);
+  }
+}
+
+function onNoClick(){
+  noCount++;
+  yesBtnScale += 0.22;
+  var btn = document.getElementById('yesBtn2');
+  btn.style.transform='scale('+yesBtnScale+')';
+  btn.style.padding='12px '+(28+noCount*8)+'px';
+  var hint = document.getElementById('noHint');
+  hint.style.display='block';
+  if(noCount>=4){
+    hint.textContent='The yes button is basically the whole screen now... 🐰😂';
+  }
+}
+
+function showCat(){
+  document.getElementById('catOverlay').classList.add('show');
+}
+
+function hideCat(){
+  document.getElementById('catOverlay').classList.remove('show');
+  goTo('page4');
+}
+
+function revealMessage(){
+  var paras=['p0','p1','p2','p3'];
+  paras.forEach(function(id,i){
+    setTimeout(function(){
+      document.getElementById(id).classList.add('visible');
+    },i*1000);
+  });
+  setTimeout(function(){
+    document.getElementById('msgName').classList.add('visible');
+  },paras.length*1000+400);
+}
+</script>
+</body>
+</html>
